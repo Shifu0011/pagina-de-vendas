@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emagreça em Casa Sem Dieta Cara - Só R$9,90</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #ff6b6b, #feca57);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23f8f9fa" width="1200" height="600"/><path fill="%23e9ecef" d="M0 300Q200 100 400 300T800 300T1200 300V600H0z"/></svg>');
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 80px 0;
+        }
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .hero p {
+            font-size: 1.4em;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+            color: white;
+            padding: 18px 40px;
+            font-size: 1.3em;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 8px 25px rgba(255,107,107,0.4);
+            transition: all 0.3s ease;
+            margin: 10px;
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(255,107,107,0.6);
+        }
+        .btn-preco {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            font-size: 1.5em;
+            padding: 25px 50px;
+        }
+        .section {
+            padding: 80px 0;
+        }
+        .section-par {
+            background: #f8f9fa;
+        }
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .texto {
+            font-size: 1.2em;
+        }
+        .texto h2 {
+            font-size: 2.5em;
+            color: #ff6b6b;
+            margin-bottom: 30px;
+        }
+        .checklist {
+            list-style: none;
+            margin: 40px 0;
+        }
+        .checklist li {
+            background: #fff;
+            padding: 15px 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+            font-size: 1.1em;
+            position: relative;
+            padding-left: 50px;
+        }
+        .checklist li::before {
+            content: "✅";
+            position: absolute;
+            left: 15px;
+            font-size: 1.5em;
+        }
+        .preco-section {
+            text-align: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 0;
+        }
+        .preco-grande {
+            font-size: 6em;
+            font-weight: bold;
+            margin: 20px 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .de {
+            text-decoration: line-through;
+            font-size: 1.5em;
+            opacity: 0.8;
+        }
+        .garantia {
+            background: #28a745;
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px auto;
+            max-width: 600px;
+            box-shadow: 0 10px 30px rgba(40,167,69,0.3);
+            text-align: center;
+        }
+        .garantia::before {
+            content: "🛡️";
+            font-size: 2em;
+            display: block;
+            margin-bottom: 15px;
+        }
+        .depoimentos {
+            background: #f8f9fa;
+            text-align: center;
+        }
+        .depoimento {
+            max-width: 400px;
+            margin: 0 auto 40px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            font-style: italic;
+        }
+        .stars {
+            color: #ffc107;
+            font-size: 1.5em;
+            margin: 15px 0;
+        }
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .hero h1 {
+                font-size: 2.5em;
+            }
+            .preco-grande {
+                font-size: 4em;
+            }
+        }
+        .urgencia {
+            background: #dc3545;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin: 30px 0;
+            border-radius: 10px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <h2>🔥 ACESSO IMEDIATO - SEM ESPERA! 🔥</h2>
+        </div>
+    </div>
+
+    <section class="hero">
+        <div class="container">
+            <h1>EMAGREÇA EM CASA<br><strong>SEM DIETA CARA</strong></h1>
+            <p>Descubra o método revolucionário que já ajudou +15.000 mulheres a perderem até 15kg SEM academia, SEM dieta restritiva e SEM passar fome!</p>
+            <a href="#comprar" class="btn btn-preco">QUERO EMAGRECER AGORA<br><span style="font-size:0.6em">Só R$9,90 - Acesso Imediato</span></a>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="content">
+                <div class="texto">
+                    <h2>🍎 VOCÊ PODE EMAGRECER<br>SEM SOFRIMENTO!</h2>
+                    <p><strong>Chega de:</strong></p>
+                    <ul class="checklist">
+                        <li>Dietas malucas que não funcionam</li>
+                        <li>Academia lotada e cara</li>
+                        <li>Passar fome o dia todo</li>
+                        <li>Remédios com efeito rebote</li>
+                        <li>Frustração com a balança</li>
+                    </ul>
+                    <p><strong>Com nosso método você vai:</strong></p>
+                    <ul class="checklist">
+                        <li>Emagrecer comendo o que gosta</li>
+                        <li>Treinar apenas 20min/dia em casa</li>
+                        <li>Ver resultado em 7 dias</li>
+                        <li>Manter o peso para sempre</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'><rect fill='%23ff6b6b' rx='20' x='50' y='50' width='300' height='400'/><circle fill='%23fff' cx='200' cy='200' r='80'/><circle fill='%23ff6b6b' cx='200' cy='200' r='60'/><text x='200' y='250' font-family='Arial' font-size='24' fill='%23fff' text-anchor='middle'>ANTES</text><rect fill='%2328a745' rx='20' x='50' y='300' width='300' height='150'/><circle fill='%23fff' cx='200' cy='375' r='40'/><circle fill='%2328a745' cx='200' cy='375' r='30'/><text x='200' y='420' font-family='Arial' font-size='24' fill='%23fff' text-anchor='middle'>DEPOIS</text></svg>" alt="Transformação" style="width:100%; height:auto; border-radius:20px; box-shadow:0 20px 40px rgba(0,0,0,0.2);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-par">
+        <div class="container">
+            <div class="urgencia">
+                ⏰ APENAS 50 VAGAS HOJE POR R$9,90! Amanhã volta para R$197!
+            </div>
+        </div>
+    </section>
+
+    <section class="preco-section" id="comprar">
+        <div class="container">
+            <h2 style="font-size:3em; margin-bottom:30px;">POR APENAS</h2>
+            <div class="preco-grande">R$ 9,90</div>
+            <div class="de">de R$197,00</div>
+            <p style="font-size:1.3em; margin:30px 0;">Acesso Imediato + Bônus Exclusivos</p>
+            
+            <div class="garantia">
+                <strong>GARANTIA DE 7 DIAS!</strong><br>
+                Se não gostar, devolvemos 100% do seu dinheiro
+            </div>
+
+            <a href="https://pay.kiwify.com.br/YOUR_LINK_AQUI" class="btn btn-preco" target="_blank">
+                SIM, QUERO EMAGRECER AGORA!<br>
+                <span style="font-size:0.7em">Pagar só R$9,90 no cartão / Pix</span>
+            </a>
+            
+            <p style="margin-top:40px; opacity:0.9; font-size:1.1em;">
+                💳 Parcelado em até 12x<br>
+                💰 Ou PIX com 10% OFF<br>
+                📱 Acesso pelo celular agora
+            </p>
+        </div>
+    </section>
+
+    <section class="section depoimentos">
+        <div class="container">
+            <h2 style="font-size:3em; color:#ff6b6b; margin-bottom:60px;">O QUE AS ALUNAS ESTÃO DIZENDO</h2>
+            
+            <div class="depoimento">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                "Perdi 12kg em 2 meses! Sem dieta, sem academia. Meu método favorito!"<br><br>
+                <strong>- Mariana Silva, 34 anos</strong>
+            </div>
+            
+            <div class="depoimento">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                "Finalmente um método que funciona! Já estava desistindo..."<br><br>
+                <strong>- Carla Santos, 42 anos</strong>
+            </div>
+            
+            <div class="depoimento">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                "Em 15 dias já vi diferença na roupa! INCRÍVEL!"<br><br>
+                <strong>- Juliana Costa, 29 anos</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-par">
+        <div class="container">
+            <div style="text-align:center; max-width:700px; margin:0 auto;">
+                <h2 style="font-size:2.5em; color:#28a745; margin-bottom:30px;">🎁 BÔNUS EXCLUSIVOS GRATUITOS</h2>
+                <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:30px; margin-top:40px;">
+                    <div style="background:white; padding:25px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.1);">
+                        <div style="font-size:2em; margin-bottom:15px;">📱</div>
+                        <h3>App de Treino</h3>
+                        <p>200 treinos de 20min para fazer em casa</p>
+                    </div>
+                    <div style="background:white; padding:25px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.1);">
+                        <div style="font-size:2em; margin-bottom:15px;">🍽️</div>
+                        <h3>Cardápio Semanal</h3>
+                        <p>Receitas fáceis e gostosas para emagrecer</p>
+                    </div>
+                    <div style="background:white; padding:25px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.1);">
+                        <div style="font-size:2em; margin-bottom:15px;">📹</div>
+                        <h3>Vídeos Práticos</h3>
+                        <p>Todos os exercícios explicados passo a passo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="preco-section">
+        <div class="container">
+            <div class="urgencia" style="background:#ff6b6b;">
+                🚨 ÚLTIMA CHANCE! Preço promocional acaba em breve! 🚨
+            </div>
+            <h2>CLIQUE AGORA E TRANSFORME SEU CORPO!</h2>
+            <a href="https://pay.kiwify.com.br/YOUR_LINK_AQUI" class="btn btn-preco" target="_blank" style="font-size:1.6em; padding:30px 60px;">
+                COMPRAR AGORA POR R$9,90
+            </a>
+        </div>
+    </section>
+
+    <footer style="background:#333; color:white; text-align:center; padding:30px 0;">
+        <div class="container">
+            <p>&copy; 2024 Emagreça em Casa. Todos os direitos reservados.</p>
+            <p style="margin-top:10px; font-size:0.9em; opacity:0.8;">
+                Resultados podem variar. Consulte seu médico antes de iniciar.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Efeito de scroll suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Contador de urgência (opcional)
+        let tempo = 3600; // 1 hora em segundos
+        const timer = setInterval(() => {
+            tempo--;
+            if (tempo < 0) {
+                clearInterval(timer);
+                document.querySelector('.urgencia').innerHTML = '⏰ PROMOÇÃO ENCERROU!';
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
